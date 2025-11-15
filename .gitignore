@@ -47,3 +47,9 @@ __pycache__/
 __blobstorage__
 __queuestorage__
 __azurite_db*__.json
+
+/modules/process_functions/config.json
+/modules/relevant_functions/config.json
+/modules/search_functions/config.json
+
+config.txt
