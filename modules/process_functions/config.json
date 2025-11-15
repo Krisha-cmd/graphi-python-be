@@ -1,0 +1,19 @@
+{
+  "durable_trigger_url": "http://localhost:7071/api/DurableComputationStarter",
+  "redis_default_ttl_seconds": 86400,
+  "upstash": {
+    "rest_url": "https://tough-koala-31329.upstash.io",
+  },
+  "cosmos": {
+    "database": "graphi-db",
+    "container": "graphi-container"
+  },
+  "list_keys": {
+    "citating": ["citatingPapers", "citedBy"],
+    "references": ["referredPapers", "referencing"]
+  },
+  "computed_flag_names": {
+    "citating": "computedCitating",
+    "references": "computedReferences"
+  }
+}
